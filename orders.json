@@ -1,0 +1,47 @@
+{
+  "RL481528024471": {
+    "status": "Warten auf Zahlung",
+    "statusClass": "pending",
+    "sender": "Alexander Berent, Ellernring 42, 18209 Bad Doberan, Deutschland",
+    "receiver": "Simone Scheffs, Michelriether Str. 3, 97839 Esselbach-Kredenbach, Deutschland",
+    "price": "2.290,00 €",
+    "description": "Hersteller: Honda<br>Typ: TL 125S<br>Fahrgestelnummer: TL125S-1014985<br>Erstzulassung: 02.1980<br>KM laut Vorbesitzer: 18.400 km<br>Leistung: 7 kW (9 PS)<br>Hubraum: 125 cm³<br>Farbe: Silber<br><br>Das Motorrad ist voll funktionsfähig, kein Umfaller oder Unfall.<br>Alle Papiere und Schlüssel sind im Lieferumfang enthalten.",
+    "address": "Simone Scheffs<br>Michelriether Str. 3<br>97839 Esselbach-Kredenbach<br>Deutschland<br>Telefon: +49 160 99126488",
+    "documents": [
+      {
+        "name": "Lieferschein",
+        "url": "docs/Lieferschein.pdf"
+      },
+      {
+        "name": "Kaufvertrag",
+        "url": "docs/Kaufvertrag.pdf"
+      },
+      {
+        "name": "Rechnung",
+        "url": "docs/Rechnung.pdf"
+      },
+      {
+        "name": "AGB",
+        "url": "docs/AGB.pdf"
+      }
+    ],
+    "orderDate": "29.12.2026",
+    "deliveryDate": "05.01.2027",
+    "pickup": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    },
+    "delivery": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    }
+  }
+}
